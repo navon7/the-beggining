@@ -1,0 +1,26 @@
+background color */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+/* This changes your headers to a nice blue color */
+h1 {
+    color: darkblue;
+    text-align: center;
+  font-family: 'Arial', sans-serif;  
+}
+
+/* This adds a border around your table */
+table {
+    border-collapse: collapse;
+    width: 50%;
+    margin: 20px auto;
+}
+p {
+ border-style:outset;
+ border:width:5px ;
+
+}
