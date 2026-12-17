@@ -1,0 +1,24 @@
+/* Page background and default text */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+/* Center and color the main heading */
+h1 {
+    color: darkblue;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Keep table cells compact and centered */
+table {
+    border-collapse: collapse;
+    width: 50%;
+    margin: 20px auto;
+}
+
+p {
+    border-style: outset;
+    border-width: 5px;
+}
