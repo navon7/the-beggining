@@ -1,17 +1,15 @@
-# Beginner HTML Practice Page
+# Beginner HTML and CSS Practice
 
-My first HTML practice page, created while learning the structure and common elements of a web page.
+My first web practice project, created while learning the structure of an HTML page and how CSS styles it.
 
 ## What it includes
 
-- A heading and paragraph
-- A link to Google
-- An image and an audio player
-- An ordered list
-- A simple table
+- HTML headings, paragraphs, links, lists, and a table
+- A linked stylesheet for page, heading, table, and paragraph styles
+- Image and audio elements (the referenced media files are not included yet)
 
 ## View the page
 
-Open [`index.html`](index.html) in a web browser. The page refers to local media files named `my.png` and `m`; add the corresponding assets or update those paths if you want the image and audio to load.
+Open [`index.html`](index.html) in a browser. It loads [`styles.css`](styles.css) from the same directory. The image and audio paths (`my.png` and `m`) need matching media files to display or play.
 
-This is an early learning project that I can build on as I practice HTML and CSS.
+This is a beginner learning project that I will continue improving as I practice web development.
